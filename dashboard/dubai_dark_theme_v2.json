@@ -1,0 +1,32 @@
+{
+  "name": "Dubai Skyline Navy",
+  "dataColors": ["#F28E6B", "#5B8DEF", "#66D9A8", "#F2B84B", "#8B7CF6", "#EF6F6C", "#4FC3F7", "#94A3B8"],
+  "background": "#1A2540",
+  "foreground": "#E2E8F0",
+  "tableAccent": "#F2B84B",
+  "good": "#66D9A8",
+  "bad": "#F28E6B",
+  "neutral": "#F2B84B",
+  "textClasses": {
+    "title": { "fontFace": "Segoe UI", "fontSize": 13, "color": "#CBD5E1" },
+    "label": { "fontFace": "Segoe UI", "fontSize": 10, "color": "#94A3B8" },
+    "callout": { "fontFace": "Segoe UI Semibold", "fontSize": 32, "color": "#F8FAFC" },
+    "header": { "fontFace": "Segoe UI Semibold", "fontSize": 12, "color": "#F8FAFC" }
+  },
+  "visualStyles": {
+    "page": {
+      "*": {
+        "background": [{ "color": { "solid": { "color": "#0F172A" } }, "transparency": 0 }],
+        "outspace": [{ "color": { "solid": { "color": "#0F172A" } } }]
+      }
+    },
+    "*": {
+      "*": {
+        "background": [{ "show": true, "color": { "solid": { "color": "#1A2540" } }, "transparency": 0 }],
+        "border": [{ "show": true, "color": { "solid": { "color": "#2A3656" } }, "radius": 14 }],
+        "title": [{ "show": true, "fontColor": { "solid": { "color": "#CBD5E1" } }, "fontSize": 13, "fontFamily": "Segoe UI", "alignment": "left" }],
+        "dropShadow": [{ "show": false }]
+      }
+    }
+  }
+}
