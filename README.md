@@ -56,6 +56,28 @@ Key decisions, each backed by a query:
 ![Areas](dashboard/screenshots/page2_areas.png)
 ![What's selling](dashboard/screenshots/page3_whats_selling.png)
 
+## Business implications and possible explanations
+
+### What the data explains
+- **Deal values fell faster than deal counts** (value -46%, count -34%, January to October) because the mix shifted toward smaller units while median price per sq ft stayed flat. The drop in sales value is largely a mix effect, not a price decline.
+- **The off-plan slowdown was broad.** Off-plan sales fell 44% outside Madinat Al Mataar. That area's June-August launch wave masked part of the decline in the headline numbers.
+- **City-wide averages understate the off-plan premium.** Within the same area, off-plan flats cost a median 41% more per sq ft than ready flats (23% to 76%), against 24% city-wide, because ready stock sits in pricier areas.
+
+### Possible explanations (not tested)
+These are hypotheses. The dataset records registered sales only, so it cannot confirm any of them.
+- **Launch timing.** Off-plan registrations depend on when developers release projects, and the June-August surge in Madinat Al Mataar looks launch-driven. *Test: project launch dates.*
+- **Demand vs supply of small units.** The shift to studios and 1-beds could reflect buyers preferring lower ticket sizes, or developers launching more small units. *Test: compare the unit mix of launches with the unit mix of sales.*
+- **Seasonality.** With one year of data, seasonal patterns cannot be separated from a trend. *Test: add 2025 data.*
+- **Market conditions** (financing costs, sentiment, supply pipeline) are not in the data. *Test: bring in external series.*
+
+### What this suggests for different readers
+- **Developers and sales teams:** demand in recent launches skews to small units, and price per sq ft held steady, so ticket size was driven by unit mix. Unit mix is a lever to examine alongside price.
+- **Buyers and investors:** compare off-plan and ready prices within the same area, not across the city. Low price per sq ft areas such as International City are cheapest per sq ft, but building age, service charges and rental yield are not in this data, so this is not evidence of better value.
+- **Market analysts:** use medians and price per sq ft, not averages. Watch concentration, because one launch zone made up 11% of all sales in this period.
+
+### Next analyses
+Rental yield by area (the DLD rents data sits beside the sales data), a year-on-year comparison with 2025, and project launch timing.
+
 ## Limitations
 
 - The data records **what happened, not why**. Nothing here explains the decline in sales.
