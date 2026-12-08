@@ -6,6 +6,8 @@ An end-to-end analysis of **112,148 residential flat and villa sales** registere
 
 ![Market trend](dashboard/screenshots/page1_market_trend.png)
 
+**[View the full dashboard as PDF (4 pages)](dashboard/dubai_real_estate_dashboard.pdf)**, no Power BI needed.
+
 ---
 
 ## Questions this project answers
@@ -104,6 +106,7 @@ sql/
   04_analysis.sql               seven business questions with findings
 dashboard/
   dubai_real_estate_dashboard.pbix
+  dubai_real_estate_dashboard.pdf   PDF export of all four pages
   screenshots/
 README.md
 ```
