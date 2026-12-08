@@ -1,0 +1,6 @@
+# Raw DLD data is downloaded separately (see README "How to reproduce")
+data/
+*.csv
+
+# Local secrets and environment files
+.env

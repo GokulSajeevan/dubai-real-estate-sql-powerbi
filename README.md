@@ -20,7 +20,8 @@ An end-to-end analysis of **112,148 residential flat and villa sales** registere
 
 ## Data
 
-- **Source:** Dubai Land Department open data, sales transactions (https://data.dubailand.gov.ae). Filters used: Transaction Type = Sales, 1 Jan 2026 to 3 Nov 2026.
+- **Source:** Real Estate Transactions, Dubai Land Department, via [data.dubai](https://data.dubai/en/l/470061) and the [DLD open data portal](https://dubailand.gov.ae/en/open-data/real-estate-data/). Filters used: Transaction Type = Sales, 1 Jan 2026 to 3 Nov 2026.
+- **Licence:** used under the [Dubai Open Data Licence](https://data.dubai/en/terms-conditions). The data embedded in the `.pbix` file remains under that licence. This is an independent analysis, not affiliated with or endorsed by Dubai Land Department or the Government of Dubai.
 - **Size:** 135,987 rows, 22 columns (transaction date, area, project, property type, rooms, price, size, off-plan or ready, nearest metro/mall/landmark, and so on).
 - The raw CSV is **not included** in this repository. See "How to reproduce" below.
 
@@ -49,9 +50,9 @@ Key decisions, each backed by a query:
 1. **Sales fell about a third.** Monthly sales dropped from 14,052 in January to 9,313 in October (-34%). Off-plan fell 42% (10,588 to 6,156) and ready fell 9% (3,464 to 3,157). The largest monthly drops were May (-27.8%), March (-17.5%) and August (-15.3%); June rebounded 35.6%, about half of it from a single launch zone (Madinat Al Mataar).
 2. **Prices held steady.** Median price per sq ft stayed between about AED 1,390 and 1,530 for ready properties, and between about 1,710 and 1,790 for off-plan after an April peak of 1,928.
 3. **Buyers moved to smaller units.** The median off-plan flat shrank from 76 sq m in January to 58 sq m in July, and recovered to 67 sq m in October. The shift was market-wide but amplified by Madinat Al Mataar, where the median flat fell from about 73 sq m to about 35 sq m from May.
-4. **Off-plan carries a premium within the same area.** Among the 15 busiest areas, off-plan flats cost 23% to 76% more per sq ft than ready flats (median 41%), compared with only 24% city-wide. Ready stock is concentrated in pricier areas, which hides the gap in the city-wide figure.
-5. **The market is concentrated.** The 15 busiest areas account for 53% of sales. Madinat Al Mataar alone is 11% of sales and 99% off-plan, but it did not cause the overall decline: off-plan sales in all other areas fell 44% (9,924 in January to 5,526 in October).
-6. **Lowest entry prices.** Among areas with 300+ ready flat sales, International City Phase 1 is cheapest at about AED 652 per sq ft, 54% below the Dubai-wide median. Jumeirah Village Circle is the deepest resale market, with 3,291 ready flat sales.
+4. **Off-plan carries a premium within the same area.** Among the 15 areas with the most flat sales (each with 100+ off-plan and 100+ ready flat sales), off-plan flats cost 23% to 76% more per sq ft than ready flats (median 41%), compared with only 24% for flats city-wide, likely because ready stock sits in pricier areas (not tested).
+5. **The market is concentrated.** The 15 busiest areas account for 53% of sales. Madinat Al Mataar alone is 11% of sales and 99% off-plan, but it does not explain the overall decline: off-plan sales in all other areas fell 44% (9,924 in January to 5,526 in October).
+6. **Lowest entry prices.** Among areas with 300+ ready flat sales, International City Phase 1 is cheapest at about AED 652 per sq ft, 54% below the Dubai-wide ready-flat median (AED 1,431). Jumeirah Village Circle is the deepest resale market, with 3,291 ready flat sales.
 
 ![Areas](dashboard/screenshots/page2_areas.png)
 ![What's selling](dashboard/screenshots/page3_whats_selling.png)
@@ -59,9 +60,9 @@ Key decisions, each backed by a query:
 ## Business implications and possible explanations
 
 ### What the data explains
-- **Deal values fell faster than deal counts** (value -46%, count -34%, January to October) because the mix shifted toward smaller units while median price per sq ft stayed flat. The drop in sales value is largely a mix effect, not a price decline.
+- **Deal values fell faster than deal counts** (value -46%, count -34%, January to October) consistent with a shift toward smaller units: median price per sq ft moved only a few percent (off-plan 1,849 to 1,789, ready 1,493 to 1,410).
 - **The off-plan slowdown was broad.** Off-plan sales fell 44% outside Madinat Al Mataar. That area's June-August launch wave masked part of the decline in the headline numbers.
-- **City-wide averages understate the off-plan premium.** Within the same area, off-plan flats cost a median 41% more per sq ft than ready flats (23% to 76%), against 24% city-wide, because ready stock sits in pricier areas.
+- **City-wide averages understate the off-plan premium.** Within the same area, off-plan flats cost a median 41% more per sq ft than ready flats (23% to 76%), against 24% for flats city-wide, likely because ready stock sits in pricier areas.
 
 ### Possible explanations (not tested)
 These are hypotheses. The dataset records registered sales only, so it cannot confirm any of them.
@@ -71,9 +72,9 @@ These are hypotheses. The dataset records registered sales only, so it cannot co
 - **Market conditions** (financing costs, sentiment, supply pipeline) are not in the data. *Test: bring in external series.*
 
 ### What this suggests for different readers
-- **Developers and sales teams:** demand in recent launches skews to small units, and price per sq ft held steady, so ticket size was driven by unit mix. Unit mix is a lever to examine alongside price.
+- **Developers and sales teams:** demand in recent launches skews to small units, and price per sq ft held steady, so smaller ticket sizes are consistent with a shift in unit mix. Unit mix is a lever to examine alongside price.
 - **Buyers and investors:** compare off-plan and ready prices within the same area, not across the city. Low price per sq ft areas such as International City are cheapest per sq ft, but building age, service charges and rental yield are not in this data, so this is not evidence of better value.
-- **Market analysts:** use medians and price per sq ft, not averages. Watch concentration, because one launch zone made up 11% of all sales in this period.
+- **Market analysts:** use medians and price per sq ft, not averages. Watch concentration, because one area (Madinat Al Mataar) made up 11% of all sales in this period.
 
 ### Next analyses
 Rental yield by area (the DLD rents data sits beside the sales data), a year-on-year comparison with 2025, and project launch timing.
